@@ -1,0 +1,113 @@
+/*Corpo do site*/
+
+body {
+    font-family: 'Times New Roman', Times, serif;
+    background-color: #1f3a5f ;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+/*Engloba o nome do Quiz, a caixa superior direita e o botão */
+
+.container {
+    background: #d6eaf8;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    width: 90%;
+    max-width: 800px;
+    text-align: center;
+    position: relative;
+}
+
+/*Esconde o botão de "próxima" para só aparecer quando responder a pergunta*/
+
+.hidden { display: none; }
+
+/* Caixa de Info Superior Direito */
+.info-box {
+    position: absolute;
+    top: -50px;
+    right: 0;
+    background: #3498db;
+    color: rgb(0, 0, 0);
+    padding: 10px;
+    border-radius: 8px;
+    font-size: 14px;
+    max-width: 200px;
+    text-align:justify;
+}
+
+/*Mostra em qual questão você está*/
+
+.header-quiz {
+    text-align: right;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+/*Engloba as perguntas, as alternativas, botão de proxima e explicação da resposta*/
+
+.quiz-content {
+    display: flex;
+    gap: 20px;
+    text-align: left;
+}
+
+/*A caixinha em que fica as perguntas, alternativas, dica, explicação e botão de próxima*/
+
+.question-container { flex: 2; }
+
+.btn-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+    margin: 20px 0;
+}
+
+/*Configuração de todos os botões do site*/
+
+button {
+    padding: 12px;
+    border: 1px solid #3498db;
+    background: white;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/*Quando passar o mouse em cima dos botões o fundo fica na cor branca*/
+
+button:hover { background: #e3f2fd; }
+
+/*Configuração dos botoões de "começar" e "próxima"*/
+
+#start-btn, #next-btn {
+    background: #27ae60;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    font-size: 1.1rem;
+}
+
+/*Se você acertar a pergunta a alternativa fica em verde, se errar ela fica em vermelho*/
+.correct { background-color: #2ecc71 !important; color: white; }
+.wrong { background-color: #e74c3c !important; color: white; }
+
+/*Configuração da caixinha de explicação das respostas corretas*/
+
+.explanation-box {
+    flex: 1;
+    background: #fdf9e7;
+    padding: 15px;
+    border-left: 5px solid #f1c40f;
+    font-size: 0.9rem;
+    height: fit-content;
+}
+
+
+
+

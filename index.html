@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz de Conhecimentos Gerais</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <div id="start-screen" class="container">
+        <div class="info-box">Este quiz de conhecimentos gerais é uma forma divertida de aprender coisas novas, reforçar o que você já viu em sala de aula e ainda competir com seus amigos para ver quem manda melhor no conhecimento!</div>
+        <h1>Quiz do Saber</h1>
+        <button id="start-btn">Começar</button>
+    </div>
+
+    <div id="quiz-screen" class="container hidden">
+        <div class="header-quiz">
+            <span id="question-counter">1/8</span>
+        </div>
+
+        <div class="quiz-content">
+            <div class="question-container">
+                <h2 id="question-text">Pergunta aqui?</h2>
+                <div id="answer-buttons" class="btn-grid">
+                    </div>
+                <button id="next-btn" class="hidden">Próxima</button>
+            </div>
+
+            <div id="explanation-box" class="explanation-box hidden">
+                <h3>Explicação:</h3>
+                <p id="explanation-text"></p>
+            </div>
+        </div>
+    </div>
+
+    <div id="result-screen" class="container hidden">
+        <h1>Resultado Final</h1>
+        <p id="score-text"></p>
+        <button onclick="location.reload()">Reiniciar Quiz</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
